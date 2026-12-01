@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma | Painel do Quadrinista</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">PQ</span>
+            <span>Painel <b>do Quadrinista</b></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="roteiros.html">Roteiros</a>
+            <a class="active" aria-current="page" href="cronograma.html">Cronograma</a>
+            <a href="referencias.html">Referências</a>
+        </nav>
+    </header>
+
+    <main class="container page-main">
+
+        <section class="page-intro">
+            <p class="eyebrow">ORGANIZAÇÃO CRIATIVA</p>
+            <h1>Cronograma de produção</h1>
+            <p>Organize suas tarefas e acompanhe as etapas de cada história.</p>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">PLANEJAMENTO</p>
+                        <h2>Nova tarefa</h2>
+                    </div>
+                </div>
+
+                <form id="task-form" class="stack-form">
+
+                    <label for="task-title">Descrição da tarefa</label>
+                    <input
+                        id="task-title"
+                        type="text"
+                        required
+                        maxlength="100"
+                        placeholder="Ex.: Finalizar página 04"
+                    >
+
+                    <label for="task-date">Prazo</label>
+                    <input id="task-date" type="date">
+
+                    <label for="task-project">Projeto relacionado</label>
+                    <input
+                        id="task-project"
+                        type="text"
+                        maxlength="70"
+                        placeholder="Nome do projeto (opcional)"
+                    >
+
+                    <button class="button" type="submit">
+                        + Adicionar tarefa
+                    </button>
+
+                </form>
+
+            </article>
+
+            <section class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">LISTA DE ATIVIDADES</p>
+                        <h2>Minhas tarefas</h2>
+                    </div>
+
+                    <span class="counter" id="task-count">
+                        0 tarefas
+                    </span>
+                </div>
+
+                <div class="filter-row">
+                    <button class="filter-button selected" data-filter="all">
+                        Todas
+                    </button>
+
+                    <button class="filter-button" data-filter="open">
+                        Pendentes
+                    </button>
+
+                    <button class="filter-button" data-filter="done">
+                        Concluídas
+                    </button>
+                </div>
+
+                <div id="task-list" class="item-list" aria-live="polite">
+                    <p class="empty-state">
+                        Adicione tarefas para montar seu cronograma.
+                    </p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Painel do Quadrinista</p>
+        <p>Suas ideias merecem ganhar vida.</p>
+    </footer>
+
+</body>
+</html>

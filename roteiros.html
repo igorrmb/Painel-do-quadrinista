@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteiros | Painel do Quadrinista</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">PQ</span>
+            <span>Painel <b>do Quadrinista</b></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a class="active" aria-current="page" href="roteiros.html">Roteiros</a>
+            <a href="cronograma.html">Cronograma</a>
+            <a href="referencias.html">Referências</a>
+        </nav>
+    </header>
+
+    <main class="container page-main">
+
+        <section class="page-intro">
+            <p class="eyebrow">ORGANIZAÇÃO CRIATIVA</p>
+            <h1>Banco de roteiros</h1>
+            <p>Guarde sinopses, ideias de cenas e anotações para suas narrativas.</p>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">NOVO TEXTO</p>
+                        <h2>Registrar roteiro</h2>
+                    </div>
+                </div>
+
+                <form id="script-form" class="stack-form">
+
+                    <label for="script-title">Título</label>
+                    <input
+                        id="script-title"
+                        type="text"
+                        required
+                        maxlength="70"
+                        placeholder="Título da história ou cena"
+                    >
+
+                    <label for="script-type">Tipo de anotação</label>
+                    <select id="script-type">
+                        <option>Sinopse</option>
+                        <option>Personagem</option>
+                        <option>Cena</option>
+                        <option>Ideia</option>
+                        <option>Diálogo</option>
+                    </select>
+
+                    <label for="script-content">Conteúdo</label>
+                    <textarea
+                        id="script-content"
+                        rows="7"
+                        required
+                        placeholder="Comece a escrever sua ideia..."
+                    ></textarea>
+
+                    <button class="button" type="submit">
+                        Salvar anotação
+                    </button>
+
+                </form>
+
+            </article>
+
+            <section class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">ARQUIVO CRIATIVO</p>
+                        <h2>Anotações salvas</h2>
+                    </div>
+
+                    <span class="counter" id="script-count">
+                        0 textos
+                    </span>
+                </div>
+
+                <div id="script-list" class="item-list" aria-live="polite">
+                    <p class="empty-state">
+                        Suas anotações aparecerão aqui.
+                    </p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Painel do Quadrinista</p>
+        <p>Suas ideias merecem ganhar vida.</p>
+    </footer>
+
+</body>
+</html>

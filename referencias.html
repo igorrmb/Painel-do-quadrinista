@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referências | Painel do Quadrinista</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">PQ</span>
+            <span>Painel <b>do Quadrinista</b></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="roteiros.html">Roteiros</a>
+            <a href="cronograma.html">Cronograma</a>
+            <a class="active" aria-current="page" href="referencias.html">Referências</a>
+        </nav>
+    </header>
+
+    <main class="container page-main">
+
+        <section class="page-intro">
+            <p class="eyebrow">ORGANIZAÇÃO CRIATIVA</p>
+            <h1>Mural de referências</h1>
+            <p>Reúna inspirações, links e observações para alimentar sua criatividade.</p>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">NOVA INSPIRAÇÃO</p>
+                        <h2>Guardar referência</h2>
+                    </div>
+                </div>
+
+                <form id="reference-form" class="stack-form">
+
+                    <label for="reference-title">Título</label>
+                    <input
+                        id="reference-title"
+                        type="text"
+                        required
+                        maxlength="70"
+                        placeholder="Ex.: Estudo de composição"
+                    >
+
+                    <label for="reference-link">Link (opcional)</label>
+                    <input
+                        id="reference-link"
+                        type="url"
+                        placeholder="https://..."
+                    >
+
+                    <label for="reference-notes">Anotações</label>
+                    <textarea
+                        id="reference-notes"
+                        rows="5"
+                        placeholder="O que você quer lembrar sobre esta referência?"
+                    ></textarea>
+
+                    <button class="button" type="submit">
+                        Salvar referência
+                    </button>
+
+                </form>
+
+            </article>
+
+            <section class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">COLEÇÃO DE IDEIAS</p>
+                        <h2>Minhas referências</h2>
+                    </div>
+
+                    <span class="counter" id="reference-count">
+                        0 itens
+                    </span>
+                </div>
+
+                <div id="reference-list" class="item-list" aria-live="polite">
+                    <p class="empty-state">
+                        Seu mural ainda está vazio.
+                    </p>
+                </div>
+
+            </section>
+
+        </section>
+
+        <section class="tip-box">
+            <strong>Dica criativa</strong>
+            <p>
+                Ao salvar uma referência, registre também o que chamou
+                sua atenção: paleta de cores, enquadramento, ritmo
+                narrativo ou design de personagem.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Painel do Quadrinista</p>
+        <p>Suas ideias merecem ganhar vida.</p>
+    </footer>
+
+</body>
+</html>

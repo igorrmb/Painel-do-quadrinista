@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Painel do Quadrinista</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">PQ</span>
+            <span>Painel <b>do Quadrinista</b></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a class="active" aria-current="page" href="projetos.html">Projetos</a>
+            <a href="roteiros.html">Roteiros</a>
+            <a href="cronograma.html">Cronograma</a>
+            <a href="referencias.html">Referências</a>
+        </nav>
+    </header>
+
+    <main class="container page-main">
+
+        <section class="page-intro">
+            <p class="eyebrow">ORGANIZAÇÃO CRIATIVA</p>
+            <h1>Meus projetos</h1>
+            <p>Cadastre suas histórias em quadrinhos e acompanhe cada produção.</p>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">NOVO CADASTRO</p>
+                        <h2>Adicionar projeto</h2>
+                    </div>
+                </div>
+
+                <form id="project-form" class="stack-form">
+
+                    <label for="project-name">Nome do projeto</label>
+                    <input
+                        id="project-name"
+                        name="name"
+                        type="text"
+                        required
+                        maxlength="70"
+                        placeholder="Ex.: A cidade das nuvens"
+                    >
+
+                    <label for="project-genre">Gênero</label>
+                    <select id="project-genre" name="genre">
+                        <option>Aventura</option>
+                        <option>Fantasia</option>
+                        <option>Drama</option>
+                        <option>Comédia</option>
+                        <option>Ficção científica</option>
+                        <option>Terror</option>
+                        <option>Outro</option>
+                    </select>
+
+                    <label for="project-status">Etapa atual</label>
+                    <select id="project-status" name="status">
+                        <option>Ideia</option>
+                        <option>Roteiro</option>
+                        <option>Esboço</option>
+                        <option>Arte-final</option>
+                        <option>Concluído</option>
+                    </select>
+
+                    <button class="button" type="submit">
+                        + Adicionar projeto
+                    </button>
+
+                </form>
+
+            </article>
+
+            <section class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">SEU PORTFÓLIO</p>
+                        <h2>Projetos cadastrados</h2>
+                    </div>
+
+                    <span class="counter" id="project-count">
+                        0 projetos
+                    </span>
+                </div>
+
+                <div id="project-list" class="item-list" aria-live="polite">
+                    <p class="empty-state">
+                        Ainda não há projetos.
+                        Cadastre sua primeira HQ ao lado.
+                    </p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Painel do Quadrinista</p>
+        <p>Suas ideias merecem ganhar vida.</p>
+    </footer>
+
+</body>
+</html>
